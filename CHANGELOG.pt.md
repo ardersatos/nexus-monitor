@@ -2,6 +2,16 @@
 
 Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na janela NOVIDADES.
 
+## v2.6.1
+[⬇ zip completo](versoes/v2.6.1/NEXUS-Monitor-v2.6.1.zip?raw=1) · [atualização](versoes/v2.6.1/NEXUS-Monitor-v2.6.1-update.zip?raw=1)
+
+- Compatibilidade geral: ratos, teclados, comandos e auscultadores de qualquer marca passam a aparecer em Dispositivos, com a bateria quando o próprio dispositivo ou o Windows a dizem (inclui auscultadores e auriculares Bluetooth).
+- Analisar o microfone: grava 8 s, mede o nível da voz, o ruído de fundo, o zumbido elétrico e o eco, e acerta o ganho sozinho. Depois ouves a mesma gravação com e sem a melhoria.
+- Portão de ruído e compressor no microfone (plugins gratuitos ReaPlugs, só descarregados se quiseres). Aviso de qualidade do micro baixa (ex. 16 kHz) com mudança para 48 kHz, e aviso quando o Discord, o NVIDIA Broadcast ou outros também estão a tratar a voz.
+- Melhorar o microfone: modos Voz clara, Voz de rádio, Menos ruído e Menos "s" a chiar, ganho do micro e teste de gravar 5 s e ouvir. Usa o mesmo motor do equalizador, no Discord, nos jogos e em tudo.
+- Equalizador: modos novos Clareza do som (voz e detalhe mais nítidos, menos som abafado) e Bass boost (graves fortes), e Música afinada. Com auscultadores reconhecidos, também em versão corrigida.
+- Equalizador redesenhado: gráfico grande onde arrastas os pontos, barras novas, ajustes com pré-visualização, os teus próprios ajustes guardados, comparação A/B (ouvir sem equalizador enquanto carregas) e modo paramétrico com arrastar, roda do rato e duplo clique.
+
 ## v2.6.0
 [⬇ zip completo](versoes/v2.6.0/NEXUS-Monitor-v2.6.0.zip?raw=1) · [atualização](versoes/v2.6.0/NEXUS-Monitor-v2.6.0-update.zip?raw=1)
 

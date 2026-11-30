@@ -2,6 +2,16 @@
 
 Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S NEW window.
 
+## v2.6.1
+[⬇ full zip](versoes/v2.6.1/NEXUS-Monitor-v2.6.1.zip?raw=1) · [update](versoes/v2.6.1/NEXUS-Monitor-v2.6.1-update.zip?raw=1)
+
+- General compatibility: mice, keyboards, controllers and headsets of any brand now show up in Devices, with the battery when the device itself or Windows reports it (includes Bluetooth headphones and earbuds).
+- Analyse the microphone: records 8 s, measures voice level, background noise, electrical hum and echo, and sets the gain for you. Then you hear the same recording with and without the improvement.
+- Noise gate and compressor on the microphone (free ReaPlugs plugins, downloaded only if you want). Low mic quality warning (e.g. 16 kHz) with a switch to 48 kHz, and a warning when Discord, NVIDIA Broadcast or others are also processing your voice.
+- Improve the microphone: Clear voice, Radio voice, Less noise and Less hissing "s" modes, mic gain and a record-5-s-and-listen test. Uses the same equalizer engine, in Discord, games and everything.
+- Equalizer: new Sound clarity mode (clearer voices and detail, less muddy sound) and Bass boost (strong bass), and a refined Music mode. With recognised headphones, also in a corrected version.
+- Redesigned equalizer: a big graph where you drag the points, new faders, presets with previews, your own saved presets, A/B comparison (hear without the equalizer while holding) and parametric mode with drag, mouse wheel and double-click.
+
 ## v2.6.0
 [⬇ full zip](versoes/v2.6.0/NEXUS-Monitor-v2.6.0.zip?raw=1) · [update](versoes/v2.6.0/NEXUS-Monitor-v2.6.0-update.zip?raw=1)
 
