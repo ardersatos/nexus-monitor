@@ -2,6 +2,30 @@
 
 Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na janela NOVIDADES.
 
+## v2.8.0
+[⬇ zip completo](versoes/v2.8.0/NEXUS-Monitor-v2.8.0.zip?raw=1) · [atualização](versoes/v2.8.0/NEXUS-Monitor-v2.8.0-update.zip?raw=1)
+
+- Novo aspeto: os cartões principais passam a blocos de cor sólida (com os anéis de traços e os números em pontos), os outros são de vidro com uma quadrícula fina, e o fundo tem uma grelha de pontos. Em todas as páginas.
+- Símbolo novo do NEXUS: um N feito de quatro barras, animado. No ícone junto ao relógio e na barra lateral, as barras do meio sobem e descem com o uso do processador e da placa gráfica.
+- Stream Deck redesenhada: números em pontos maiores e fáceis de ler nas teclas pequenas, gráfico em colunas de pontos, anel de traços, estilo novo Bloco (a tecla inteira na cor do sensor) e um painel de definições novo.
+- Stream Deck: botão novo para mudar o som do PC para um dispositivo à tua escolha (auscultadores, colunas ou microfone). A tecla mostra qual está em uso.
+- Estilo novo Instrumento (passa a ser o aspeto do NEXUS; os outros continuam em Opções → Aparência). Números principais num visor de pontos, anéis feitos de traços, núcleos em barras de cápsula onde só o mais ocupado tem cor, títulos sem maiúsculas a gritar, cartões calmos com bordas finas e sem brilho.
+- Temas redesenhados: todas as paletas foram refeitas de raiz com cores calculadas para terem o mesmo contraste em todos os temas, menos néon, texto mais legível e cores de aviso que se distinguem bem do destaque.
+- Menu do ícone junto ao relógio redesenhado: CPU, RAM e GPU com barras, interruptores em vez de caixas de visto, cada tema mostra as suas cores e cantos redondos no Windows 11. O painel que aparece ao passar o rato tem o mesmo aspeto.
+- Ficheiros entre o telemóvel e o PC (Opções → Telemóvel e remoto): pela página do NEXUS no telemóvel (cartão FICHEIROS) e pela app LocalSend (grátis, Android e iPhone), sempre dentro da rede de casa. Envia e recebe ficheiros e mensagens; cada telemóvel ou envio é aceite no PC.
+- Atualizar programas (Deep Scan → Programas): procura versões novas dos programas instalados com o winget do Windows e atualiza um, os escolhidos ou todos, sem janelas. Só se liga à internet quando carregas no botão; dá para desligar a telemetria do winget.
+- Mais auscultadores com bateria: Razer BlackShark V2 HyperSpeed, Razer Kraken V4 e Sony INZONE H5.
+- Modo de jogo do som (em Auscultadores e microfone): o Windows passa a misturar o som em blocos mais pequenos, com menos atraso (ex.: 10 ms → 2,7 ms), em qualquer auscultador cujo driver o permita.
+- Mais marcas com bateria (protocolos do projeto open source Halo Battery): HyperX Cloud II Wireless, Cloud Flight, Cloud Alpha Wireless, Cloud Alpha 2, Cloud III S, Cloud Core; ratos MSI sem fios (VERSA, Clutch GM31/GM41, STRIKE PRO); Logitech G435; Glorious Model O/D Wireless; Rapoo VT7/VT9/V700.
+- Mais leve: os dispositivos que só têm bateria são lidos de 15 em 15 a 30 em 30 segundos em vez de a cada 4, e a procura de dispositivos lê cada um só uma vez.
+- HyperX Cloud III Wireless e Cloud II Core Wireless: o recetor deixa de aparecer como "compatibilidade geral"; mostra a bateria, se está a carregar e, com os auscultadores desligados, aparece como desligado.
+- Som 3D nos auscultadores (em Auscultadores e microfone): Windows Sonic, grátis e já incluído no Windows, ou Dolby Atmos / DTS se estiverem instalados, com um clique.
+- Razer Hammerhead V3 X HyperSpeed: os auriculares aparecem em Dispositivos com a bateria de cada um (esquerdo e direito), se estão ligados ou no estojo, e o aviso de bateria fraca.
+- Todos os ratos, de qualquer marca: velocidade do ponteiro, linhas da roda e velocidade do duplo clique diretamente no cartão do rato, mais atalhos para medir a taxa real e testar o duplo clique.
+- Compatibilidade geral: estava desligada por um erro (uma marca repetida na lista); os ratos e auscultadores Logitech/Razer que o módulo da marca não encontra também passam a aparecer, e os auscultadores reconhecem-se pelo nome.
+- Compatibilidade geral: os ratos com fio (como os da MSI) já não aparecem como "Recetor sem fios"; o nome passa a vir do próprio dispositivo USB quando falta.
+- O equalizador já não falha com "(403) Proibido" em algumas redes: o motor tenta vários servidores e, se nenhum der, usa o ficheiro que descarregaste para as Transferências.
+
 ## v2.6.1
 [⬇ zip completo](versoes/v2.6.1/NEXUS-Monitor-v2.6.1.zip?raw=1) · [atualização](versoes/v2.6.1/NEXUS-Monitor-v2.6.1-update.zip?raw=1)
 

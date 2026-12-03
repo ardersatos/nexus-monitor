@@ -2,6 +2,30 @@
 
 Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S NEW window.
 
+## v2.8.0
+[⬇ full zip](versoes/v2.8.0/NEXUS-Monitor-v2.8.0.zip?raw=1) · [update](versoes/v2.8.0/NEXUS-Monitor-v2.8.0-update.zip?raw=1)
+
+- New look: the main cards become solid colour blocks (with the tick rings and dot numbers), the others are glass with a fine grid, and the background has a dot grid. On every page.
+- New NEXUS symbol: an N made of four bars, animated. In the icon next to the clock and in the sidebar, the middle bars rise and fall with processor and graphics card usage.
+- Redesigned Stream Deck: larger dot numbers that are easy to read on small keys, graph as dot columns, tick ring, new Block style (the whole key in the sensor colour) and a new settings panel.
+- Stream Deck: new button to switch the PC sound to a device of your choice (headphones, speakers or microphone). The key shows which one is in use.
+- New Instrument style (becomes NEXUS's look; the others stay in Options → Appearance). Main numbers on a dot-matrix display, rings made of ticks, cores as capsule bars where only the busiest one is colored, titles without shouting capitals, calm cards with thin borders and no glow.
+- Redesigned themes: every palette was rebuilt from scratch with colors calculated to have the same contrast in every theme, less neon, more readable text and warning colors that stand apart from the accent.
+- Redesigned menu of the icon next to the clock: CPU, RAM and GPU with bars, switches instead of checkboxes, each theme shows its colors and rounded corners on Windows 11. The panel that appears on mouse hover has the same look.
+- Files between phone and PC (Options → Phone and remote): through the NEXUS page on the phone (FILES card) and the LocalSend app (free, Android and iPhone), always inside your home network. Sends and receives files and messages; each phone or transfer is accepted on the PC.
+- Update programs (Deep Scan → Programs): checks installed programs for new versions with Windows' winget and updates one, the selected ones or all, without windows. Only goes online when you press the button; winget's telemetry can be turned off.
+- More headsets with battery: Razer BlackShark V2 HyperSpeed, Razer Kraken V4 and Sony INZONE H5.
+- Sound game mode (in Headphones and microphone): Windows mixes sound in smaller blocks, with less delay (e.g. 10 ms → 2.7 ms), on any headset whose driver allows it.
+- More brands with battery (protocols from the open source Halo Battery project): HyperX Cloud II Wireless, Cloud Flight, Cloud Alpha Wireless, Cloud Alpha 2, Cloud III S, Cloud Core; MSI wireless mice (VERSA, Clutch GM31/GM41, STRIKE PRO); Logitech G435; Glorious Model O/D Wireless; Rapoo VT7/VT9/V700.
+- Lighter: battery-only devices are read every 15 to 30 seconds instead of every 4, and the device scan reads each one only once.
+- HyperX Cloud III Wireless and Cloud II Core Wireless: the receiver no longer shows up as "general compatibility"; it shows the battery, whether it is charging and, with the headset off, it shows as off.
+- 3D sound in your headphones (in Headphones and microphone): Windows Sonic, free and built into Windows, or Dolby Atmos / DTS if installed, in one click.
+- Razer Hammerhead V3 X HyperSpeed: the earbuds show up in Devices with the battery of each one (left and right), whether they are connected or in the case, and the low-battery alert.
+- Every mouse, any brand: pointer speed, wheel lines and double-click speed right on the mouse card, plus shortcuts to measure the real rate and test the double click.
+- General compatibility: it was turned off by a bug (a duplicated brand in the list); Logitech/Razer mice and headsets the brand module misses now show up too, and headsets are recognised by name.
+- General compatibility: wired mice (like MSI ones) no longer show up as "Wireless receiver"; when the name is missing it now comes from the USB device itself.
+- The equalizer no longer fails with "(403) Forbidden" on some networks: the engine tries several servers and, if none works, uses the file you downloaded to your Downloads folder.
+
 ## v2.6.1
 [⬇ full zip](versoes/v2.6.1/NEXUS-Monitor-v2.6.1.zip?raw=1) · [update](versoes/v2.6.1/NEXUS-Monitor-v2.6.1-update.zip?raw=1)
 
