@@ -1,6 +1,8 @@
 <div align="center">
 
-# ◈ NEXUS // MONITOR
+<img src="docs/img/logo.svg" alt="" width="84">
+
+# NEXUS Monitor
 
 **Monitor do PC, otimizações para jogos e controlo pelo telemóvel — tudo a correr só no teu PC.**
 
@@ -36,7 +38,10 @@ O NEXUS Monitor é uma app para Windows que mostra, em tempo real e numa página
 | 🌐 **Rede** | Ping contínuo, melhor DNS, teste de velocidade e de bufferbloat, Wi-Fi, quem usa a internet, prioridade de rede para o jogo, Wake-on-LAN. |
 | 🔒 **Sistema** | Segurança do Windows, versão e fim do suporte, atualizações (desinstalar uma), crashes explicados, reparar o Windows, tempo de arranque. |
 | 📱 **Telemóvel** | Painel no telemóvel (app no ecrã principal), comando para o PC, abrir jogos, desligar quando um download acaba. Cada telemóvel é aceite no PC. |
-| 🎛 **Stream Deck** | Teclas com gráficos ao vivo, ações do NEXUS e música com a capa do que está a tocar. |
+| 🎛 **Stream Deck** | Teclas com valores ao vivo fáceis de ler mesmo nas teclas pequenas (gráfico, anel, número ou bloco de cor), ações do NEXUS, trocar o dispositivo de som e música com a capa do que está a tocar. |
+| 📂 **Ficheiros** | Envia ficheiros e mensagens entre o telemóvel e o PC, pela página do NEXUS ou pela app grátis LocalSend, sem sair da rede de casa. |
+| ⬆ **Atualizar programas** | Procura versões novas dos programas instalados com o winget do Windows e atualiza-os sem janelas a aparecer. |
+| 🎨 **Temas** | Dezenas de temas com cores equilibradas, claros e escuros, e um ícone do NEXUS animado que acompanha o processador e a placa gráfica. |
 
 <table>
 <tr>
@@ -47,7 +52,13 @@ O NEXUS Monitor é uma app para Windows que mostra, em tempo real e numa página
 <td><img src="docs/img/hardware.png" alt="Hardware" width="440"></td>
 <td><img src="docs/img/discos.png" alt="Discos" width="440"></td>
 </tr>
+<tr>
+<td><img src="docs/img/rede.png" alt="Rede" width="440"></td>
+<td><img src="docs/img/deep-scan.png" alt="Deep Scan" width="440"></td>
+</tr>
 </table>
+
+<p align="center"><img src="docs/img/streamdeck.png" alt="Teclas da Stream Deck" width="660"></p>
 
 <sub>Imagens com dados de exemplo.</sub>
 

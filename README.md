@@ -1,6 +1,8 @@
 <div align="center">
 
-# ◈ NEXUS // MONITOR
+<img src="docs/img/logo.svg" alt="" width="84">
+
+# NEXUS Monitor
 
 **PC monitor, gaming optimisations and phone control — everything runs on your own PC.**
 
@@ -36,7 +38,10 @@ It's made for gamers but explained for people who don't know much about PCs: eve
 | 🌐 **Network** | Continuous ping, best DNS, speed and bufferbloat tests, Wi-Fi, who's using the internet, game network priority, Wake-on-LAN. |
 | 🔒 **System** | Windows security, version and end of support, updates (uninstall one), crashes explained, Windows repair, boot time. |
 | 📱 **Phone** | Dashboard on your phone (home-screen app), gamepad for the PC, launch games, shut down when a download finishes. Each phone must be accepted on the PC. |
-| 🎛 **Stream Deck** | Keys with live graphs, NEXUS actions and music with the cover of what's playing. |
+| 🎛 **Stream Deck** | Keys with live values that are easy to read even on small keys (graph, ring, number or colour block), NEXUS actions, switching your sound device and music with the cover of what's playing. |
+| 📂 **Files** | Send files and messages between your phone and the PC, through the NEXUS page or the free LocalSend app, without leaving your home network. |
+| ⬆ **Update programs** | Checks your installed programs for new versions with Windows' winget and updates them without windows popping up. |
+| 🎨 **Themes** | Dozens of themes with balanced colours, light and dark, and an animated NEXUS icon that follows your processor and graphics card. |
 
 <table>
 <tr>
@@ -47,7 +52,13 @@ It's made for gamers but explained for people who don't know much about PCs: eve
 <td><img src="docs/img/hardware.png" alt="Hardware" width="440"></td>
 <td><img src="docs/img/discos.png" alt="Drives" width="440"></td>
 </tr>
+<tr>
+<td><img src="docs/img/rede.png" alt="Network" width="440"></td>
+<td><img src="docs/img/deep-scan.png" alt="Deep Scan" width="440"></td>
+</tr>
 </table>
+
+<p align="center"><img src="docs/img/streamdeck.png" alt="Stream Deck keys" width="660"></p>
 
 <sub>Screenshots with sample data, interface in Portuguese (it switches to your language).</sub>
 
