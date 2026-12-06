@@ -2,6 +2,37 @@
 
 Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na janela NOVIDADES.
 
+## v2.8.1
+[⬇ zip completo](versoes/v2.8.1/NEXUS-Monitor-v2.8.1.zip?raw=1) · [atualização](versoes/v2.8.1/NEXUS-Monitor-v2.8.1-update.zip?raw=1)
+
+- Procurar foto na internet mostra várias fotos para escolheres (as deste modelo e dos sites oficiais primeiro). Stream Deck: as teclas de bateria já não se esquecem do dispositivo depois de atualizar o NEXUS.
+- Fotos: a busca também usa o DuckDuckGo quando o Bing não dá nada, a tua foto ou a encontrada já se tira sempre, e os dispositivos que já têm foto deixam de mostrar os botões. No Editar painel os cartões já não saltam a cada segundo enquanto rolas.
+- Rolar a página já não dá saltos para trás a editar o painel, numa vista tua ou em Dispositivos. A procura de fotos confirma que a imagem é mesmo do modelo (nada de um rato no lugar dos auriculares).
+- Editar painel: cada cartão principal tem versões com menos ou mais informação (botão − = +). A Rede em Menos fica só com a descida e a subida; em Mais mostra os totais, o adaptador e um gráfico maior.
+- Editar painel: ao esconder um cartão, ele desliza para o fim e os outros fecham o espaço. Os cartões ficam arrumados sem buracos a meio, e podes largar um cartão num espaço vazio: fica nessa coluna.
+- Dispositivos sem foto no SignalRGB: botão «Procurar foto na internet» (só quando carregas: pesquisa o nome primeiro nos sites oficiais da marca, guarda uma foto sem fundo no PC e pára) ou uma foto tua.
+- Stream Deck: a tecla de mudar o som deixou de falhar quando o Windows demora (auscultadores a acordar). Confirma a troca, faz uma de cada vez e não falha se já estiver nesse dispositivo. A bateria dos auriculares com estojo tem o texto maior.
+- 30 fundos novos em Aparência → Fundo: 18 fixos (matriz de LED, papel milimétrico, grão, topográfico, céu…) e 12 animados (céu a cintilar, radar, chuva de pontos, equalizador…). Ficam na cor do tema; os animados param com a janela escondida, durante um jogo e com Animações desligadas.
+- Fotos reais dos dispositivos, sem fundo (opção em Dispositivos, desligada por defeito): o endereço vem dos plugins do SignalRGB no PC e cada foto é descarregada uma vez e guardada no PC.
+- Tema novo por defeito: preto, branco e cinzento, com vermelho só no que precisa de atenção. Os quatro cartões principais ficam todos da mesma cor, lisos e sem brilho. As cores antigas continuam no tema Ciano.
+- Ícones desenhados em vez de emojis em todo o NEXUS (menu, botões e avisos).
+- Mais animação: os cartões entram em cascata ao abrir a página, deslizam para o sítio novo quando mudas de vista e o cartão que aquece faz um aviso. Desliga-se em Opções → Aparência → Animações.
+- Cartões opcionais no Painel (mostram-se em Editar painel): baterias dos dispositivos, música a tocar com botões, o que limita os FPS, tempo por imagem e espaço nos discos.
+- Bateria: o tempo que falta conta só o tempo em que o dispositivo está ligado e vai descendo com o uso (antes saía muito exagerado). Na Stream Deck aparece em letra grande.
+- Tutorial atualizado: vistas e cartões opcionais, e a pesquisa em todo o NEXUS.
+- Editar painel: cada cartão tem Menos, Normal e Mais informação (na Rede, Menos mostra só a descida e a subida e Mais mostra o gráfico maior, os totais e os detalhes do adaptador).
+- Editar painel: ao esconder um cartão, ele desliza para o fim e os outros fecham o espaço, em vez de ficar um buraco a meio.
+- Dispositivos: podes pôr uma foto tua nos modelos que não têm foto (fica só no PC e o fundo liso sai sozinho).
+- Stream Deck: a troca de som já não fica presa nem dá falha quando o Windows demora, e a tecla de bateria lembra-se do dispositivo e da última bateria mesmo quando ele desaparece da lista.
+- Versões beta (Opções → Atualizações → Receber versões beta): recebe as novidades antes de toda a gente, se quiseres. Desligado, só recebes as versões finais.
+- Stream Deck: teclas de bateria, de som e de música redesenhadas, com letras grandes. A bateria mostra-se como uma pilha com a % em grande; o nome do dispositivo de som e o título da música aparecem inteiros (em páginas, se forem compridos).
+- Auriculares: a bateria de cada lado e do estojo, com teclas na Stream Deck (uma geral e uma por lado). AirPods e Beats também, se ligares a opção em Dispositivos (só ouve o sinal Bluetooth que eles já emitem; nada sai do PC).
+- Painel à tua maneira: em cima dos cartões escolhes a vista (Normal, Jogo, Trabalho, Stream ou uma tua). Em «Editar painel» arrastas os cartões, escondes os que não usas e escolhes a vista que abre sozinha quando começas um jogo.
+- Stream Deck: estilos novos para as teclas (ponteiro, líquido, medidor de som, osciloscópio e gráfico gigante por várias teclas), números a rolar e carrossel, em que uma tecla mostra até 4 sensores.
+- Stream Deck: teclas novas para o 1% low e o FPS mínimo, um contador, o símbolo vivo do NEXUS, a capa do jogo com as horas jogadas, fechar o jogo que congelou e o limite de FPS, sem o RivaTuner nas placas NVIDIA.
+- Pesquisa em todo o NEXUS: carrega em Ctrl+K (ou /) em qualquer página, ou em Procurar na barra lateral, e escreve o que queres fazer, como «menos lag», «PC lento» ou «microfone baixo». Leva-te direto à caixa ou à definição certa, mesmo noutra página, e aceita erros de escrita. Corre só no browser: nada sai do PC.
+- Mudar de tema e de página ficou mais fluido: cada página abre já com as tuas cores e o teu estilo, mudar de página tem um fundido curto com a barra lateral parada, e trocar de tema faz um fundido em vez de um salto.
+
 ## v2.8.0
 [⬇ zip completo](versoes/v2.8.0/NEXUS-Monitor-v2.8.0.zip?raw=1) · [atualização](versoes/v2.8.0/NEXUS-Monitor-v2.8.0-update.zip?raw=1)
 
@@ -72,7 +103,7 @@ Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na
 - Stream Deck: um dispositivo desligado mostra a última bateria conhecida, a cinzento. Corrigido: o plugin não se instalava desde a 2.5.1 (erro ao compilar).
 - Tutorial novo: passa pelas páginas (Monitor, Performance e Deep Scan), abre cada separador e mostra as funções principais com dicas, incluindo o que é a Rota para jogos.
 - Cada caixa diz logo, numa frase, o que é e o que faz (a explicação completa continua no ⓘ). Os títulos ficaram todos iguais, sem ícones só nalguns.
-- Primeiros socorros: cada passo tem "ir →" para a caixa certa, e há guias novos (jogo que não abre por causa do anti-cheat, dispositivos que não aparecem, equalizador, NEXUS que fechou, plugin da Stream Deck).
+- Primeiros socorros: cada passo tem "ir" para a caixa certa, e há guias novos (jogo que não abre por causa do anti-cheat, dispositivos que não aparecem, equalizador, NEXUS que fechou, plugin da Stream Deck).
 - Corrigido: o assistente de configuração nunca aparecia sozinho depois do tutorial; as definições já não se perdem se o PC desligar a meio de gravar; links para outro separador na mesma página já funcionam.
 - Ensinar ao NEXUS: percebe sozinho o que é cada leitura. Dizes o que queres ensinar (bateria, a carregar, DPI ou outra coisa), ele lê o dispositivo várias vezes, ignora o que muda sozinho e sugere o mais provável com a explicação e a confiança. A bateria também se reconhece pela tensão (mV).
 - Testar o monitor a partir do telemóvel faz o teste no monitor do PC (o telemóvel serve de comando para passar de ecrã); antes testava o ecrã do telemóvel.
@@ -175,8 +206,8 @@ Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na
 ## v2.3
 [⬇ zip completo](versoes/v2.3/NEXUS-Monitor-v2.3.zip?raw=1) · [atualização](versoes/v2.3/NEXUS-Monitor-v2.3-update.zip?raw=1)
 
-- DEEP SCAN organizado em separadores: 🔍 Analisar (o mapa e as pastas), 🧹 Limpar, ❤ Saúde e 📦 Programas. Tudo o que é discos está lá: vida dos SSD (TB escritos e ritmo por dia), otimizar discos (TRIM/desfragmentar), espaço escondido, poupar o SSD, espaço da Steam e programas esquecidos.
-- PERFORMANCE reorganizada: Hardware só com as peças, Sistema com o Windows e os drivers, e um separador novo 🩺 PROBLEMAS com tudo o que serve quando algo corre mal (primeiros socorros, crashes, testes, reparar, arranque lento, PC que não dorme, zip de suporte).
+- DEEP SCAN organizado em separadores: Analisar (o mapa e as pastas), Limpar, Saúde e Programas. Tudo o que é discos está lá: vida dos SSD (TB escritos e ritmo por dia), otimizar discos (TRIM/desfragmentar), espaço escondido, poupar o SSD, espaço da Steam e programas esquecidos.
+- PERFORMANCE reorganizada: Hardware só com as peças, Sistema com o Windows e os drivers, e um separador novo PROBLEMAS com tudo o que serve quando algo corre mal (primeiros socorros, crashes, testes, reparar, arranque lento, PC que não dorme, zip de suporte).
 - NVIDIA App: um botão desliga a app, o overlay, o arranque, o serviço e as tarefas dela (o driver e o Painel de Controlo ficam). "Manter desligada" volta a desligar sempre que o NEXUS abre.
 - Jogos: engasgos (soluços) contados por sessão com os minutos piores, tempo de carregamento por disco, fechar programas ao jogar e reabrir no fim, overlays ativos e abrir jogos pelo telemóvel.
 - Hardware: fonte de alimentação (chega ou não, com aviso de pico), o que limita o boost, simulador de upgrade, inventário com números de série e garantias, baterias dos periféricos e drivers gráficos antigos.
@@ -191,7 +222,7 @@ Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na
 - Gráfico de cada sessão de jogo, FPS por euro no simulador de upgrade, aviso de driver gráfico antigo, desinstalar drivers antigos (Sistema) e programas esquecidos (Deep Scan → Programas).
 - Processos: clica no nome para saberes o que é e se é seguro fechar. No topo do painel, o estado do PC numa frase.
 - Deep Scan: o aviso dos discos agora diz o motivo e o que fazer. Otimizar: cada categoria mostra o ganho estimado. Painel numa janela com Edge, Chrome, Brave ou Vivaldi.
-- Botão 🧒 SIMPLES na Performance: explicações muito simples em cada cartão.
+- Botão SIMPLES na Performance: explicações muito simples em cada cartão.
 - Corrigido: o plugin da Stream Deck já não fecha por causa de uma tradução repetida, e o instalador apaga o plugin antigo antes de compilar.
 - Corrigido no instalador: a janela para escolher a pasta já não abre escondida atrás da consola (e se não abrir, passa a pedir o caminho escrito); a pasta escolhida já não se perde quando o administrador é outra conta do Windows.
 

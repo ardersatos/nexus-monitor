@@ -2,6 +2,37 @@
 
 Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S NEW window.
 
+## v2.8.1
+[⬇ full zip](versoes/v2.8.1/NEXUS-Monitor-v2.8.1.zip?raw=1) · [update](versoes/v2.8.1/NEXUS-Monitor-v2.8.1-update.zip?raw=1)
+
+- Find photo online shows several photos to choose from (this model and official sites first). Stream Deck: battery keys no longer forget the device after updating NEXUS.
+- Photos: the search also uses DuckDuckGo when Bing finds nothing, your own or a found photo can always be removed, and devices that already have a photo no longer show the buttons. In Edit dashboard cards no longer jump every second while you scroll.
+- Scrolling no longer jumps back while editing the dashboard, in your own view or in Devices. Photo search checks the image really is that model (no mouse instead of earbuds).
+- Edit dashboard: each main card has versions with less or more information (− = + button). Network on Less shows only download and upload; on More it shows totals, the adapter and a bigger graph.
+- Edit dashboard: when you hide a card it slides to the end and the others close the gap. Cards stay packed with no holes in the middle, and you can drop a card into an empty space: it stays in that column.
+- Devices without a photo in SignalRGB: "Find photo online" button (only when you click: searches the name on the brand's official sites first, saves a background-free photo on the PC and stops) or your own photo.
+- Stream Deck: the switch-sound key no longer fails when Windows is slow (headphones waking up). It confirms the switch, does one at a time and does not fail if that device is already in use. The earbuds-with-case battery key has bigger text.
+- 30 new backgrounds in Appearance → Background: 18 still (LED matrix, graph paper, grain, topographic, sky…) and 12 animated (twinkling sky, radar, dot rain, equalizer…). They follow the theme colour; animated ones pause when the window is hidden, during a game and with Animations off.
+- Real device photos, without background (option in Devices, off by default): the address comes from the SignalRGB plugins on the PC and each photo is downloaded once and kept on the PC.
+- New default theme: black, white and grey, with red only for what needs attention. The four main cards share one colour, flat and without shine. The old colours stay in the Cyan theme.
+- Drawn icons instead of emojis across NEXUS (menu, buttons and alerts).
+- More animation: cards cascade in when the page opens, slide to their new place when you switch views, and a card that overheats gives a signal. Turn it off in Options → Appearance → Animations.
+- Optional dashboard cards (show them in Edit dashboard): device batteries, now playing with buttons, what limits the FPS, frame time and drive space.
+- Battery: the time left only counts the time the device is on and goes down as you use it (it used to be far too high). On the Stream Deck it shows in large text.
+- Updated tutorial: views and optional cards, and search across NEXUS.
+- Edit dashboard: every card has Less, Normal and More information (on Network, Less shows only download and upload, More shows a bigger graph, the totals and the adapter details).
+- Edit dashboard: a card you hide slides to the end and the others close the gap, instead of leaving a hole in the middle.
+- Devices: you can add your own photo for models that have none (it stays on the PC and a plain background is removed automatically).
+- Stream Deck: switching the sound device no longer hangs or shows a failure when Windows is slow, and the battery key remembers the device and its last battery even when it drops off the list.
+- Beta versions (Options → Updates → Get beta versions): get new features before everyone else, if you want. Off, you only get final versions.
+- Stream Deck: battery, sound and music keys redesigned with large text. Battery shows as a cell with a big %; the sound device name and the song title show in full (in pages if they are long).
+- Earbuds: battery of each side and of the case, with Stream Deck keys (one overall and one per side). AirPods and Beats too, if you turn on the option in Devices (it only listens to the Bluetooth signal they already send; nothing leaves the PC).
+- Dashboard your way: above the cards you pick the view (Normal, Game, Work, Stream or your own). In “Edit dashboard” you drag the cards, hide the ones you don’t use and choose the view that opens by itself when you start a game.
+- Stream Deck: new key styles (needle, liquid, level meter, oscilloscope and a giant graph across several keys), rolling numbers and carousel, where one key shows up to 4 sensors.
+- Stream Deck: new keys for 1% low and minimum FPS, a counter, the live NEXUS symbol, game cover art with hours played, closing a frozen game and the FPS limit, without RivaTuner on NVIDIA cards.
+- Search all of NEXUS: press Ctrl+K (or /) on any page, or Search in the sidebar, and type what you want to do, like “less lag”, “slow PC” or “quiet mic”. It takes you straight to the right box or setting, even on another page, and tolerates typos. It runs only in the browser: nothing leaves the PC.
+- Switching themes and pages is smoother: each page opens with your colours and style already applied, changing page has a short fade with the sidebar staying still, and changing theme fades instead of jumping.
+
 ## v2.8.0
 [⬇ full zip](versoes/v2.8.0/NEXUS-Monitor-v2.8.0.zip?raw=1) · [update](versoes/v2.8.0/NEXUS-Monitor-v2.8.0-update.zip?raw=1)
 
@@ -72,7 +103,7 @@ Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S
 - Stream Deck: a device that is off shows its last known battery, in grey. Fixed: the plugin had not installed since 2.5.1 (build error).
 - New tutorial: it goes through the pages (Monitor, Performance and Deep Scan), opens each tab and shows the main features with tips, including what Game route is.
 - Each box now says right away, in one line, what it is and what it does (the full explanation is still in the ⓘ). All titles now look the same, without icons on only some.
-- First aid: each step has "go →" to the right box, and there are new guides (game that will not open because of the anti-cheat, devices not showing up, equalizer, NEXUS closed, Stream Deck plugin).
+- First aid: each step has "go" to the right box, and there are new guides (game that will not open because of the anti-cheat, devices not showing up, equalizer, NEXUS closed, Stream Deck plugin).
 - Fixed: the setup assistant never appeared by itself after the tutorial; settings are no longer lost if the PC turns off while saving; links to another tab on the same page now work.
 - Teach NEXUS: it works out by itself what each reading is. You say what you want to teach (battery, charging, DPI or something else), it reads the device several times, ignores what changes by itself and suggests the most likely one with the explanation and the confidence. The battery is also recognised by its voltage (mV).
 - Testing the monitor from the phone runs the test on the PC monitor (the phone works as a remote to change screens); before it tested the phone screen.
@@ -175,8 +206,8 @@ Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S
 ## v2.3
 [⬇ full zip](versoes/v2.3/NEXUS-Monitor-v2.3.zip?raw=1) · [update](versoes/v2.3/NEXUS-Monitor-v2.3-update.zip?raw=1)
 
-- DEEP SCAN organised in tabs: 🔍 Analyse (the map and folders), 🧹 Clean, ❤ Health and 📦 Programs. Everything about drives is there: SSD life (TB written and daily rate), optimise drives (TRIM/defrag), hidden space, save the SSD, Steam space and forgotten programs.
-- PERFORMANCE reorganised: Hardware only has the parts, System has Windows and drivers, and a new 🩺 PROBLEMS tab gathers everything for when something goes wrong (first aid, crashes, tests, repair, slow boot, PC that won't sleep, support zip).
+- DEEP SCAN organised in tabs: Analyse (the map and folders), Clean, Health and Programs. Everything about drives is there: SSD life (TB written and daily rate), optimise drives (TRIM/defrag), hidden space, save the SSD, Steam space and forgotten programs.
+- PERFORMANCE reorganised: Hardware only has the parts, System has Windows and drivers, and a new PROBLEMS tab gathers everything for when something goes wrong (first aid, crashes, tests, repair, slow boot, PC that won't sleep, support zip).
 - NVIDIA App: one button turns off the app, overlay, startup, service and its tasks (driver and Control Panel stay). "Keep it off" turns it off again every time NEXUS opens.
 - Games: stutters counted per session with the worst minutes, loading time per drive, close programs while gaming and reopen them after, active overlays and launch games from your phone.
 - Hardware: power supply (enough or not, with peak alert), what limits boost, upgrade simulator, inventory with serial numbers and warranties, peripheral batteries and old graphics drivers.
@@ -191,7 +222,7 @@ Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S
 - A graph of each game session, FPS per euro in the upgrade simulator, old graphics driver warning, uninstall old drivers (System) and forgotten programs (Deep Scan → Programs).
 - Processes: click the name to see what it is and whether it is safe to close. At the top of the dashboard, the PC status in one sentence.
 - Deep Scan: drive warnings now say why and what to do. Optimise: each category shows the estimated gain. Dashboard in a window with Edge, Chrome, Brave or Vivaldi.
-- 🧒 SIMPLE button in Performance: very simple explanations on every card.
+- SIMPLE button in Performance: very simple explanations on every card.
 - Fixed: the Stream Deck plugin no longer closes because of a duplicated translation, and the installer deletes the old plugin before compiling.
 - Fixed in the installer: the folder picker no longer opens hidden behind the console (and if it does not open, it asks for a typed path); the chosen folder is no longer lost when the administrator is another Windows account.
 
