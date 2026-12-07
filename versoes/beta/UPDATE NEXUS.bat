@@ -3,14 +3,14 @@ chcp 65001 >NUL
 setlocal EnableExtensions
 call :nxlang
 setlocal EnableExtensions EnableDelayedExpansion
-set "VER=2.8.1"
+set "VER=2.8.2"
 title NEXUS Monitor %VER% !T_1!
 cd /d "%~dp0"
 set "HERE=%~dp0"
 if "%HERE:~-1%"=="\" set "HERE=%HERE:~0,-1%"
 set "DEST=%LOCALAPPDATA%\Programs\NEXUS Monitor"
 for /F %%a in ('echo prompt $E ^| cmd') do set "ESC=%%a"
-set "C=%ESC%[96m" & set "M=%ESC%[95m" & set "G=%ESC%[92m" & set "Y=%ESC%[93m" & set "R=%ESC%[91m" & set "D=%ESC%[90m" & set "B=%ESC%[1m" & set "N=%ESC%[0m"
+set "W=%ESC%[97m" & set "C=%ESC%[97m" & set "M=%ESC%[97m" & set "G=%ESC%[92m" & set "Y=%ESC%[93m" & set "R=%ESC%[91m" & set "D=%ESC%[90m" & set "B=%ESC%[1m" & set "N=%ESC%[0m"
 set "HR=%D%  ────────────────────────────────────────────────────────────%N%"
 set "PS=powershell -NoProfile -ExecutionPolicy Bypass -File "%HERE%\nexus_files.ps1""
 
@@ -91,22 +91,24 @@ call :tirarModulos
 for /f "tokens=1,2" %%a in ("%CP%") do (set "NCOP=%%a" & set "NDEL=%%b")
 if exist "%DEST%\NexusMonitor.cs" (call :ok "%NCOP% !T_14! %NDEL% !T_13!") else (call :falha "!T_12! %DEST%" & goto erroFim)
 cd /d "%DEST%"
+call :compilarComecar "%DEST%"
 
-call :passo "NEXUS Monitor"
-call :compilarNexus || goto erroFim
-call :ok "!T_15! %VER%"
 
 rem o plugin da Stream Deck atualiza-se sempre com o NEXUS (e instala-se se a app Stream Deck existir)
 if "%PLUGSTATE%"=="ok" goto atalhos
 if "%PLUGSTATE%"=="nenhum" if not defined SDEXE goto atalhos
-call :passo "!T_16!"
+call :passo "!T_15!"
 call :instalarPlugin
-if "%PLUGRES%"=="ok" call :ok "!T_17!"
-if "%PLUGRES%"=="novo" call :ok "!T_18!"
-if "%PLUGRES%"=="erro" call :falha "!T_19!"
-if "%PLUGRES%"=="copia" call :falha "!T_20!"
+if "%PLUGRES%"=="ok" call :ok "!T_16!"
+if "%PLUGRES%"=="novo" call :ok "!T_17!"
+if "%PLUGRES%"=="erro" call :falha "!T_18!"
+if "%PLUGRES%"=="copia" call :falha "!T_19!"
 
 :atalhos
+call :passo "NEXUS Monitor"
+call :compilarEsperar || goto erroFim
+call :ok "!T_20! %VER%"
+
 call :passo "!T_21!"
 call :registar
 call :ok "!T_23! %VER% !T_22!"
@@ -119,7 +121,7 @@ for /f "tokens=1,2" %%a in ("%RES%") do if "%%b"=="0" (call :ok "!T_26! %%a") el
 
 :reabrir
 call :passo "!T_27!"
-start "" "%DEST%\NEXUS Monitor.exe"
+if defined JA (start "" "%DEST%\NEXUS Monitor.exe" --quiet) else (start "" "%DEST%\NEXUS Monitor.exe")
 call :ok "!T_28!"
 
 echo.
@@ -130,7 +132,7 @@ echo %HR%
 echo.
 del "%COPIAS%" >NUL 2>NUL
 echo   %D%!T_33!%N%
-timeout /t 3 >NUL
+timeout /t 2 >NUL
 goto autoApagar
 
 :precisaCompleto
@@ -188,12 +190,8 @@ exit /b 1
 rem ================================================================ FUNÇÕES
 :logo
 echo.
-echo   %C%███╗   ██╗███████╗██╗  ██╗██╗   ██╗███████╗%N%
-echo   %C%████╗  ██║██╔════╝╚██╗██╔╝██║   ██║██╔════╝%N%
-echo   %C%██╔██╗ ██║█████╗   ╚███╔╝ ██║   ██║███████╗%N%
-echo   %M%██║╚██╗██║██╔══╝   ██╔██╗ ██║   ██║╚════██║%N%
-echo   %M%██║ ╚████║███████╗██╔╝ ██╗╚██████╔╝███████║%N%
-echo   %M%╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝%N%  %D%MONITOR %VER%%N%
+echo   %W%%B%N E X U S%N%  %R%●%N%  %D%M O N I T O R   %VER%%N%
+echo   %D%────────────────────────────────────────────────────────────%N%
 echo.
 exit /b 0
 
@@ -225,23 +223,34 @@ if exist "%LOCALAPPDATA%\WhirlwindFX\SignalRgb" set "TEMSR=1"
 if not defined TEMSR for /f "usebackq delims=" %%d in (`powershell -NoProfile -Command "[Environment]::GetFolderPath('MyDocuments')"`) do del "%%d\WhirlwindFX\Plugins\NEXUS_Monitor.js" >NUL 2>NUL
 exit /b 0
 
-rem cria o NEXUS Monitor.exe na pasta do NEXUS
-:compilarNexus
-pushd "%DEST%"
-del "NEXUS Monitor.exe" >NUL 2>NUL
-"%CSC%" /nologo /codepage:65001 /target:winexe /optimize+ /out:"NEXUS Monitor.exe" /win32icon:nexus.ico /resource:index.html,index.html /resource:disk.html,disk.html /resource:pad.html,pad.html /resource:perf.html,perf.html /resource:i18n.js,i18n.js /resource:tour.js,tour.js /resource:fundos.js,fundos.js /resource:shell.js,shell.js /r:System.Management.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Core.dll /r:System.ServiceProcess.dll /r:Microsoft.VisualBasic.dll NexusMonitor.cs codigo\*.cs > erro.txt 2>&1
-if not exist "NEXUS Monitor.exe" (
+rem cria o NEXUS Monitor.exe a partir da pasta %1, em paralelo com o resto da instalação (fica pronto mais cedo)
+:compilarComecar
+set "BLD=%TEMP%\nexus_build"
+rmdir /s /q "%BLD%" >NUL 2>NUL
+mkdir "%BLD%" >NUL 2>NUL
+> "%BLD%\c.cmd" echo @cd /d "%~1"
+>>"%BLD%\c.cmd" echo @"%CSC%" /nologo /codepage:65001 /target:winexe /optimize+ /out:"%BLD%\NEXUS Monitor.exe" /win32icon:nexus.ico /resource:index.html,index.html /resource:disk.html,disk.html /resource:pad.html,pad.html /resource:perf.html,perf.html /resource:i18n.js,i18n.js /resource:tour.js,tour.js /resource:fundos.js,fundos.js /resource:nx-texto.ttf,nx-texto.ttf /resource:nx-texto-forte.ttf,nx-texto-forte.ttf /resource:nx-numeros.ttf,nx-numeros.ttf /resource:shell.js,shell.js /r:System.Management.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Core.dll /r:System.ServiceProcess.dll /r:Microsoft.VisualBasic.dll NexusMonitor.cs codigo\*.cs ^> "%BLD%\erro.txt" 2^>^&1
+>>"%BLD%\c.cmd" echo @echo ok^> "%BLD%\fim.txt"
+start "" /b cmd /c ""%BLD%\c.cmd""
+exit /b 0
+
+rem espera que o NEXUS Monitor.exe acabe de ser criado e põe-no na pasta do NEXUS
+:compilarEsperar
+for /l %%n in (1,1,600) do if not exist "%BLD%\fim.txt" ping -n 1 -w 200 127.255.255.255 >NUL
+for /l %%n in (1,1,180) do if not exist "%BLD%\fim.txt" timeout /t 1 /nobreak >NUL
+if not exist "%BLD%\NEXUS Monitor.exe" (
   call :falha "!T_55!"
   echo.
-  type erro.txt
+  type "%BLD%\erro.txt"
+  copy /y "%BLD%\erro.txt" "%DEST%\erro.txt" >NUL 2>NUL
   echo.
   echo   %D%!T_57!%DEST%!T_56!%N%
-  popd
   exit /b 1
 )
-del erro.txt >NUL 2>NUL
-> "versao.txt" echo %VER%
-popd
+copy /y "%BLD%\NEXUS Monitor.exe" "%DEST%\NEXUS Monitor.exe" >NUL 2>NUL || (call :falha "!T_58!" & exit /b 1)
+> "%DEST%\versao.txt" echo %VER%
+del "%DEST%\erro.txt" >NUL 2>NUL
+rmdir /s /q "%BLD%" >NUL 2>NUL
 exit /b 0
 
 rem PLUGSTATE = nenhum / velho / ok, comparando a assinatura com a do plugin instalado
@@ -272,7 +281,7 @@ del "%DEST%\erro_deck.txt" >NUL 2>NUL
 if not defined SDEXE for /f "usebackq delims=" %%p in (`powershell -NoProfile -Command "(Get-Process StreamDeck -ErrorAction SilentlyContinue | Select-Object -First 1).Path"`) do set "SDEXE=%%p"
 taskkill /im "StreamDeck.exe" /f >NUL 2>NUL
 taskkill /im "NexusDeck.exe" /f >NUL 2>NUL
-timeout /t 2 /nobreak >NUL
+for /l %%n in (1,1,8) do tasklist /fi "imagename eq StreamDeck.exe" 2>NUL | find /i "StreamDeck.exe" >NUL && ping -n 1 -w 250 127.255.255.255 >NUL
 rem a Stream Deck pode demorar a largar os ficheiros: tenta até 3 vezes e confere que o plugin copiado é mesmo o novo
 set "CPOK="
 for /l %%i in (1,1,3) do if not defined CPOK (
@@ -300,22 +309,27 @@ reg add "%UK%" /v UninstallString /d "cmd.exe /c \"\"%DEST%\UNINSTALL NEXUS.bat\
 reg add "%UK%" /v NoModify /t REG_DWORD /d 1 /f >NUL
 reg add "%UK%" /v NoRepair /t REG_DWORD /d 1 /f >NUL
 rem os atalhos que existirem passam a apontar para a pasta certa (não cria os que o utilizador não quis)
-powershell -NoProfile -Command "$p=[Environment]::GetFolderPath('Programs')+'\NEXUS Monitor.lnk'; if(-not (Test-Path -LiteralPath $p)){exit}; $s=(New-Object -ComObject WScript.Shell).CreateShortcut($p); $s.TargetPath='%DEST%\NEXUS Monitor.exe'; $s.WorkingDirectory='%DEST%'; $s.IconLocation='%DEST%\NEXUS Monitor.exe,0'; $s.Description='NEXUS Monitor'; $s.Save()" >NUL 2>NUL
-powershell -NoProfile -Command "$p=[Environment]::GetFolderPath('Desktop')+'\NEXUS Monitor.lnk'; if(-not (Test-Path -LiteralPath $p)){exit}; $s=(New-Object -ComObject WScript.Shell).CreateShortcut($p); $s.TargetPath='%DEST%\NEXUS Monitor.exe'; $s.WorkingDirectory='%DEST%'; $s.IconLocation='%DEST%\NEXUS Monitor.exe,0'; $s.Description='NEXUS Monitor'; $s.Save()" >NUL 2>NUL
+powershell -NoProfile -Command "$t='%DEST%\NEXUS Monitor.exe'; $w=New-Object -ComObject WScript.Shell; foreach($d in 'Programs','Desktop'){ $p=[Environment]::GetFolderPath($d)+'\NEXUS Monitor.lnk'; if(Test-Path -LiteralPath $p){ $s=$w.CreateShortcut($p); $s.TargetPath=$t; $s.WorkingDirectory='%DEST%'; $s.IconLocation=$t+',0'; $s.Description='NEXUS Monitor'; $s.Save() } }" >NUL 2>NUL
 exit /b 0
 
 rem fecha o NEXUS com calma (retoma apps em pausa) e só depois à força
 :fecharNexus
 tasklist /fi "imagename eq NEXUS Monitor.exe" 2>NUL | find /i "NEXUS Monitor.exe" >NUL || exit /b 0
 curl -s -m 3 -X POST http://127.0.0.1:8765/api/shutdown >NUL 2>NUL
-timeout /t 2 /nobreak >NUL
+rem espera só o que for preciso (até ~3 s) em vez de 3 s sempre
+for /l %%n in (1,1,12) do (
+  tasklist /fi "imagename eq NEXUS Monitor.exe" 2>NUL | find /i "NEXUS Monitor.exe" >NUL || goto fechado
+  ping -n 1 -w 250 127.255.255.255 >NUL
+)
 taskkill /im "NEXUS Monitor.exe" /f >NUL 2>NUL
+:fechado
 taskkill /im "PresentMon.exe" /f >NUL 2>NUL
-timeout /t 1 /nobreak >NUL
 exit /b 0
 
 :temPawn
-powershell -NoProfile -Command "if (Get-ItemProperty 'HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*','HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -like 'PawnIO*' }) { exit 0 } else { exit 1 }" >NUL 2>NUL
+reg query "HKLM\Software\Microsoft\Windows\CurrentVersion\Uninstall" /s /f "PawnIO" /d >NUL 2>NUL && exit /b 0
+reg query "HKLM\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall" /s /f "PawnIO" /d >NUL 2>NUL && exit /b 0
+exit /b 1
 exit /b %errorlevel%
 
 rem apaga os ficheiros extraídos do zip (e este .bat) depois de a janela fechar
@@ -354,12 +368,12 @@ set "T_11=Ficheiros"
 set "T_12=não consegui copiar para"
 set "T_13=a mais removidos"
 set "T_14=atualizados,"
-set "T_15=atualizado para"
-set "T_16=Plugin Stream Deck"
-set "T_17=já atualizado"
-set "T_18=atualizado"
-set "T_19=erro ao criar - vê o erro_deck.txt"
-set "T_20=não consegui copiar"
+set "T_15=Plugin Stream Deck"
+set "T_16=já atualizado"
+set "T_17=atualizado"
+set "T_18=erro ao criar - vê o erro_deck.txt"
+set "T_19=não consegui copiar"
+set "T_20=atualizado para"
 set "T_21=Atalhos"
 set "T_22=registada"
 set "T_23=versão"
@@ -397,6 +411,7 @@ set "T_54=3. Abre a pasta extraída e corre o UPDATE NEXUS.bat de lá."
 set "T_55=erro ao criar o programa"
 set "T_56=) a quem te deu o NEXUS."
 set "T_57=Envia o ficheiro erro.txt ("
+set "T_58=não consegui substituir o programa - está aberto?"
 exit /b 0
 :nxl_en
 set "K_YN=YN" & set "K_SEC=HBT" & set "K_S1=H" & set "K_S2=B" & set "K_S3=T"
@@ -414,12 +429,12 @@ set "T_11=Files"
 set "T_12=couldn't copy to"
 set "T_13=extra ones removed"
 set "T_14=updated,"
-set "T_15=updated to"
-set "T_16=Stream Deck plugin"
-set "T_17=already up to date"
-set "T_18=updated"
-set "T_19=build error - see erro_deck.txt"
-set "T_20=couldn't copy"
+set "T_15=Stream Deck plugin"
+set "T_16=already up to date"
+set "T_17=updated"
+set "T_18=build error - see erro_deck.txt"
+set "T_19=couldn't copy"
+set "T_20=updated to"
 set "T_21=Shortcuts"
 set "T_22=registered"
 set "T_23=version"
@@ -457,6 +472,7 @@ set "T_54=3. Open the extracted folder and run UPDATE NEXUS.bat from there."
 set "T_55=error building the program"
 set "T_56=) to whoever gave you NEXUS."
 set "T_57=Send the erro.txt file ("
+set "T_58=could not replace the program - is it open?"
 exit /b 0
 :nxl_es
 set "K_YN=SN" & set "K_SEC=AEC" & set "K_S1=A" & set "K_S2=E" & set "K_S3=C"
@@ -474,12 +490,12 @@ set "T_11=Archivos"
 set "T_12=no pude copiar a"
 set "T_13=sobrantes eliminados"
 set "T_14=actualizados,"
-set "T_15=actualizado a"
-set "T_16=Plugin de Stream Deck"
-set "T_17=ya actualizado"
-set "T_18=actualizado"
-set "T_19=error al crear - mira erro_deck.txt"
-set "T_20=no pude copiar"
+set "T_15=Plugin de Stream Deck"
+set "T_16=ya actualizado"
+set "T_17=actualizado"
+set "T_18=error al crear - mira erro_deck.txt"
+set "T_19=no pude copiar"
+set "T_20=actualizado a"
 set "T_21=Accesos directos"
 set "T_22=registrada"
 set "T_23=versión"
@@ -517,6 +533,7 @@ set "T_54=3. Abre la carpeta extraída y ejecuta UPDATE NEXUS.bat desde allí."
 set "T_55=error al crear el programa"
 set "T_56=) a quien te dio NEXUS."
 set "T_57=Envía el archivo erro.txt ("
+set "T_58=no pude sustituir el programa - ¿está abierto?"
 exit /b 0
 :nxl_fr
 set "K_YN=ON" & set "K_SEC=ICS" & set "K_S1=I" & set "K_S2=C" & set "K_S3=S"
@@ -534,12 +551,12 @@ set "T_11=Fichiers"
 set "T_12=impossible de copier vers"
 set "T_13=en trop supprimés"
 set "T_14=mis à jour,"
-set "T_15=mis à jour vers"
-set "T_16=Plugin Stream Deck"
-set "T_17=déjà à jour"
-set "T_18=mis à jour"
-set "T_19=erreur de création - voir erro_deck.txt"
-set "T_20=copie impossible"
+set "T_15=Plugin Stream Deck"
+set "T_16=déjà à jour"
+set "T_17=mis à jour"
+set "T_18=erreur de création - voir erro_deck.txt"
+set "T_19=copie impossible"
+set "T_20=mis à jour vers"
 set "T_21=Raccourcis"
 set "T_22=enregistrée"
 set "T_23=version"
@@ -577,6 +594,7 @@ set "T_54=3. Ouvre le dossier extrait et lance UPDATE NEXUS.bat depuis celui-ci.
 set "T_55=erreur lors de la création du programme"
 set "T_56=) à la personne qui t'a donné NEXUS."
 set "T_57=Envoie le fichier erro.txt ("
+set "T_58=impossible de remplacer le programme - est-il ouvert ?"
 exit /b 0
 :nxl_de
 set "K_YN=JN" & set "K_SEC=HWE" & set "K_S1=H" & set "K_S2=W" & set "K_S3=E"
@@ -594,12 +612,12 @@ set "T_11=Dateien"
 set "T_12=konnte nicht kopieren nach"
 set "T_13=überflüssige entfernt"
 set "T_14=aktualisiert,"
-set "T_15=aktualisiert auf"
-set "T_16=Stream-Deck-Plugin"
-set "T_17=bereits aktuell"
-set "T_18=aktualisiert"
-set "T_19=Fehler beim Erstellen - siehe erro_deck.txt"
-set "T_20=konnte nicht kopieren"
+set "T_15=Stream-Deck-Plugin"
+set "T_16=bereits aktuell"
+set "T_17=aktualisiert"
+set "T_18=Fehler beim Erstellen - siehe erro_deck.txt"
+set "T_19=konnte nicht kopieren"
+set "T_20=aktualisiert auf"
 set "T_21=Verknüpfungen"
 set "T_22=eingetragen"
 set "T_23=Version"
@@ -637,4 +655,5 @@ set "T_54=3. Öffne den entpackten Ordner und starte dort UPDATE NEXUS.bat."
 set "T_55=Fehler beim Erstellen des Programms"
 set "T_56=) an die Person, von der du NEXUS hast."
 set "T_57=Schicke die Datei erro.txt ("
+set "T_58=Programm konnte nicht ersetzt werden - ist es geöffnet?"
 exit /b 0
