@@ -2,6 +2,29 @@
 
 Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S NEW window.
 
+## v2.8.2
+[⬇ full zip](versoes/v2.8.2/NEXUS-Monitor-v2.8.2.zip?raw=1) · [update](versoes/v2.8.2/NEXUS-Monitor-v2.8.2-update.zip?raw=1)
+
+- New installer: a single screen with everything already chosen, Enter installs (a number changes an option), in the new black and white look.
+- Widgets: when one grows, the ones below move down in the same column instead of jumping sideways; the battery widget keeps its size even with no devices.
+- Widgets: when the one above shrinks again (or you hide it), the ones that moved down go back up; batteries show the device icon inside the ring instead of a cut-off name.
+- Batteries: right-click the widget, Change icon, to pick a device icon if NEXUS guesses wrong.
+- Batteries: the short device name is back underneath, whole and without ellipsis (without the brand).
+- Widgets: more red details, like on the iPhone: the weekday on the clock, widget titles and today's letter on the calendar.
+- Batteries: wireless devices that are off also show up (with their last battery, dimmed), wireless only; with more than four, the widget gets another row of rings. They are grouped by type: mice together, headsets together, and so on.
+- New (experimental): liquid glass on the widgets, with a light rim and a soft glow on the edges, like on the iPhone. Works with any wallpaper, animated too. It is off: turn it on in Options, under widgets.
+- Music: the widget no longer flickers to "nothing playing" when Windows briefly loses the session.
+- Music: iPhone-style time bar (elapsed and remaining time); a long title scrolls slowly and continuously; play and pause respond right away.
+- Calendar: rows closer together, number and today's circle aligned; System with continuous, aligned rings, and the time with its colon centred. Stream Deck: smoother animations, with low CPU.
+- Faster installer and update: the program is built in parallel with everything else (closing NEXUS, copying, downloads, Stream Deck) and shortcuts are made in one go.
+- Aesthetic widgets (experimental, their own category): day of the week, time, date and how much of the year has passed, each in its own widget, in a geometric font drawn by NEXUS, with no box and an option to stretch the letters edge to edge.
+- New widgets: shortcuts (free memory, game mode, switch power plan and toggle the overlay with one click) and a month calendar with Portuguese holidays and the next holiday.
+- New widgets: temperatures, what is using the PC and sound (switch output, microphone and mute with one click). Each widget comes in small, medium or large (right-click it), System shows processor and graphics card power, Network shows every drive and the music cover appears.
+- Widgets: sized in desktop icons and snapped to their grid (they never overlap), an iPhone-like font (Inter) and their own customisation: numbers, text colour, accent, more or less opaque glass, corners and a clock with seconds or 12 hours.
+- Desktop widgets (Settings → Appearance): clock, system, music with buttons, batteries and network with drives. Four looks (like the cards, liquid glass, dark glass and no background, 100% transparent), adjustable size and locked position. Covered by windows or games they use nothing.
+- New styles: Liquid glass and Dark liquid glass, with glass panels over your wallpaper (read only from the PC).
+- Stream Deck: the “lowest battery” key ignores devices that are off, asleep or earbuds in the case, and the device list only shows connected ones.
+
 ## v2.8.1
 [⬇ full zip](versoes/v2.8.1/NEXUS-Monitor-v2.8.1.zip?raw=1) · [update](versoes/v2.8.1/NEXUS-Monitor-v2.8.1-update.zip?raw=1)
 
