@@ -15,6 +15,7 @@ Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S
 - New (experimental): liquid glass on the widgets, with a light rim and a soft glow on the edges, like on the iPhone. Works with any wallpaper, animated too. It is off: turn it on in Options, under widgets.
 - Music: the widget no longer flickers to "nothing playing" when Windows briefly loses the session.
 - Music: iPhone-style time bar (elapsed and remaining time); a long title scrolls slowly and continuously; play and pause respond right away.
+- Widgets: they stay visible when you use Show desktop.
 - Calendar: rows closer together, number and today's circle aligned; System with continuous, aligned rings, and the time with its colon centred. Stream Deck: smoother animations, with low CPU.
 - Faster installer and update: the program is built in parallel with everything else (closing NEXUS, copying, downloads, Stream Deck) and shortcuts are made in one go.
 - Aesthetic widgets (experimental, their own category): day of the week, time, date and how much of the year has passed, each in its own widget, in a geometric font drawn by NEXUS, with no box and an option to stretch the letters edge to edge.

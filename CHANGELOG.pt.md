@@ -15,6 +15,7 @@ Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na
 - Nova (experimental): vidro líquido nos widgets, com aro de luz e brilho suave nas bordas, como no iPhone. Funciona com qualquer papel de parede, também animado. Está desligado: liga-o em Opções, nos widgets.
 - Música: o widget já não pisca para "nada a tocar" quando o Windows perde a sessão por um instante.
 - Música: barra do tempo ao estilo do iPhone (tempo decorrido e tempo que falta); um título comprido corre devagar e em contínuo; tocar e pausar responde logo.
+- Widgets: ao usar «Mostrar o ambiente de trabalho» os widgets continuam à vista.
 - Calendário: linhas mais juntas, número e círculo de hoje alinhados; o Sistema com anéis contínuos e alinhados, e a hora com os dois pontos centrados. Stream Deck: animações mais fluidas, com pouco CPU.
 - Instalador e update mais rápidos: o programa é criado em paralelo com o resto (fechar o NEXUS, copiar, downloads, Stream Deck) e os atalhos fazem-se de uma vez.
 - Widgets de estética (experimental, categoria à parte): dia da semana, horas, data e o ano que já passou, cada um no seu widget, numa letra geométrica desenhada pelo NEXUS, sem caixa, com a opção de esticar as letras de ponta a ponta.
