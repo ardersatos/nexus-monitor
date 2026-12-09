@@ -1,19 +1,20 @@
 {
- "ver": "2.8.2",
+ "ver": "2.8.3",
  "beta": 0,
  "date": "2026-12-09",
- "full": "versoes/v2.8.2/NEXUS-Monitor-v2.8.2.zip",
- "full_sha256": "4d74aefd52a14288884da4f791d374d4933dfa5ee49385fe8a5ebdfb17ed2d4b",
- "full_size": 1903398,
- "update": "versoes/v2.8.2/NEXUS-Monitor-v2.8.2-update.zip",
- "update_sha256": "ef2d371343de4a9a1e7c7ead110278171cd301c400f4ebd3acdb4918780b819d",
- "update_size": 1800416,
- "updater": "versoes/v2.8.2/UPDATE NEXUS.bat",
- "updater_sha256": "a25d588555e0059a650f828598183660f681054b6f87575c468d95f511dcd410",
+ "full": "versoes/v2.8.3/NEXUS-Monitor-v2.8.3.zip",
+ "full_sha256": "594fd8f2f0994f75299b6b524c3abe686dd55d9da429b00a824b94d22f702087",
+ "full_size": 1903401,
+ "update": "versoes/v2.8.3/NEXUS-Monitor-v2.8.3-update.zip",
+ "update_sha256": "9247808e6c99e288be839935b9889c4168819a8726f55538cf59bf150409b1fb",
+ "update_size": 1800425,
+ "updater": "versoes/v2.8.3/UPDATE NEXUS.bat",
+ "updater_sha256": "21f399ddaac9597abdcf7b4791ed40b2527c22a02b829fe5f6037690794b2955",
  "update_from": [
   "2.6.1",
   "2.8.0",
-  "2.8.1"
+  "2.8.1",
+  "2.8.2"
  ],
  "update_files": [
   "CHANGELOG.pt.txt",

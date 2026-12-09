@@ -2,8 +2,8 @@
 
 Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na janela NOVIDADES.
 
-## v2.8.2
-[⬇ zip completo](versoes/v2.8.2/NEXUS-Monitor-v2.8.2.zip?raw=1) · [atualização](versoes/v2.8.2/NEXUS-Monitor-v2.8.2-update.zip?raw=1)
+## v2.8.3
+[⬇ zip completo](versoes/v2.8.3/NEXUS-Monitor-v2.8.3.zip?raw=1) · [atualização](versoes/v2.8.3/NEXUS-Monitor-v2.8.3-update.zip?raw=1)
 
 - Instalador novo: um só ecrã com tudo já escolhido, Enter instala (um número muda uma opção), com o aspeto novo a preto e branco.
 - Widgets: quando um cresce, os de baixo descem na mesma coluna em vez de saltarem para o lado; o de baterias mantém o tamanho mesmo sem dispositivos.

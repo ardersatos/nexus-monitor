@@ -2,8 +2,8 @@
 
 Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S NEW window.
 
-## v2.8.2
-[⬇ full zip](versoes/v2.8.2/NEXUS-Monitor-v2.8.2.zip?raw=1) · [update](versoes/v2.8.2/NEXUS-Monitor-v2.8.2-update.zip?raw=1)
+## v2.8.3
+[⬇ full zip](versoes/v2.8.3/NEXUS-Monitor-v2.8.3.zip?raw=1) · [update](versoes/v2.8.3/NEXUS-Monitor-v2.8.3-update.zip?raw=1)
 
 - New installer: a single screen with everything already chosen, Enter installs (a number changes an option), in the new black and white look.
 - Widgets: when one grows, the ones below move down in the same column instead of jumping sideways; the battery widget keeps its size even with no devices.
