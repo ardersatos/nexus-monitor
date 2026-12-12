@@ -2,6 +2,50 @@
 
 Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S NEW window.
 
+## v2.8.4
+[⬇ full zip](versoes/v2.8.4/NEXUS-Monitor-v2.8.4.zip?raw=1) · [update](versoes/v2.8.4/NEXUS-Monitor-v2.8.4-update.zip?raw=1)
+
+- Widgets: removed the (experimental) aesthetic widgets from 2.8.3: weekday, time, date and year; the «Aesthetic» letter style stays.
+- Widgets: iOS-style glass (new option in Options, under widgets): soft light falling from the top, a fine glow along the edges and a very thin rim of light; dark glass no longer lightens. Off, you keep the previous glass.
+- Equalizer: behind the curve you see the sound passing through the device (spectrum analyser, on the PC only), the curve is smooth and there is a distortion-protection control; the warning that the device is not set up is now easy to see.
+- Headsets: when you plug in the cable to charge, they no longer appear twice in the battery list.
+- Widgets: the sun arc connects to the ball, the Moon is sharper and more realistic (the dark side is still visible) and the world map is bigger and cleaner.
+- Widgets: automatic light or dark text from the wallpaper (also with Wallpaper Engine); widget stacks (right-click, «Join a stack with…», and the mouse wheel switches); iPhone-style edit mode (right-click, «Edit widgets»: they wiggle and get a remove and a resize button); clicking a widget opens the right NEXUS page.
+- System: the numbers inside the rings (CPU, GPU, RAM) glide from one value to the next instead of jumping.
+- Batteries: new icons in the device rings (mouse, keyboard, headphones, earbuds, controller and other), more detailed and in the style of Apple widgets.
+- Widgets: new «Applications» widget: shortcuts to the programs you choose, as glass tiles with each one’s icon. Click to open; right-click to add or remove programs and shortcuts. Everything stays saved on the PC.
+- Widgets: new «Weather» widget: city, temperature, conditions and the next 6 hours; at night it shows the drawn Moon phase. It needs the internet, so it is off: turn on «Look up the weather on the internet» (it only sends the city’s coordinates to open-meteo.com).
+- Widgets: new «Sun and Moon» widget: the next sunrise or sunset with the day arc and a big Moon showing today’s phase. Calculated on the PC, no internet.
+- Widgets: new «World map» widget: a dotted map with the day and night line, the analog clock’s cities highlighted and the first one’s time in large. Calculated on the PC, no internet.
+- Widgets: the cities for weather and sun are now the main ones of each country of NEXUS’s languages (Lisbon, São Paulo, Madrid, Mexico City, Paris, Berlin, London and New York); the new widgets now have the same widths and heights as the others; the analog clock has a new design.
+- Batteries: «full in …» is no longer cut off: the time text has more room.
+- Batteries: the time to 100 % is saved in the NEXUS settings: restarting or updating NEXUS in the middle of a charge no longer loses it.
+- Batteries: a time to 100 % already calculated never goes back to «calculating»: with no new pace, the previous one keeps counting down, and the pace is saved at once for the next charges.
+- Widgets: text that does not fit the width shrinks a little before being cut (for example «full in 3h24» in batteries).
+- Widgets: when covered by another window or a program is full screen, they do not draw, do not read data and barely wake up (less usage).
+- Batteries: devices are grouped by type (mice, keyboards, headphones, controllers…) and, within each type, in alphabetical order.
+- Batteries: the time left until empty is also stored (recalculated every 10 minutes, counting down by itself in between) and learns over the cycles, using fewer resources.
+- Batteries: the charge time learns over the recharges: the pace of each charge joins the average of the previous ones, so it gets more accurate.
+- Batteries: the time to 100 % is stored and only recalculated every 5 minutes (between calculations it counts down by itself and changes are smoothed).
+- Batteries: the time to 100 % shows up sooner (measured from the first charge step) and a failed reading no longer wipes it.
+- Batteries: the «charging» indicator no longer disappears for a few seconds when a mouse reading fails.
+- Widgets: the rings glide to the new value with a smoother motion in real time (still 25 frames per second, no extra cost).
+- Batteries: while the time to 100 % is not yet known (the first minutes of charging), «calculating» is shown.
+- Lyrics: the move from one line to the next is slower and smoother, with the lines starting in a cascade.
+- Lyrics: a phrase taller than the window keeps its size and slowly scrolls down, in time with the music, to show the rest.
+- Lyrics: the song position is read with its exact time and without rounding, so the lyrics stay in sync with what you hear.
+- Batteries: with more than 4 devices, the rows are balanced (5 = 3+2) instead of a lone ring.
+- Batteries: a charging device shows how long is left until 100 % («full in 1h20»), based on the charging pace.
+- Music: clicking the time bar (in the normal widget and the lyrics one) jumps to that point of the song or video; the lyrics one also shows the app that is playing.
+- Smoother widgets: they appear growing slightly and fading in, and the rings glide to the new value instead of jumping.
+- «Music with lyrics» widget: the blurred cover as background, the small cover, the buttons and the time bar; shows the lyrics in time with the music (optional, off by default: looks them up on lrclib.net or reads .lrc files from the PC).
+- Widgets: the blur behind them now follows the rounded corners (before, a dark rectangle showed behind each widget).
+- Analog clock: small with one clock, medium with four cities (time, «Today/Tomorrow» and the hour difference); the face is light by day and dark at night.
+- Sound: when Windows fails to read the device list, NEXUS tries again and keeps the last good list.
+- Stream Deck: if the sound device is off, the key shows its name and «off» instead of «not found».
+- Stream Deck: the sound output keys find the device faster and follow it if Windows changes its id.
+- Batteries: low battery (20% or less) in alert red, also on devices that are off; while charging, the ring turns green with a bolt.
+
 ## v2.8.3
 [⬇ full zip](versoes/v2.8.3/NEXUS-Monitor-v2.8.3.zip?raw=1) · [update](versoes/v2.8.3/NEXUS-Monitor-v2.8.3-update.zip?raw=1)
 
@@ -18,7 +62,6 @@ Every version is in [`versoes/`](versoes). NEXUS shows these notes in the WHAT'S
 - Widgets: they stay visible when you use Show desktop.
 - Calendar: rows closer together, number and today's circle aligned; System with continuous, aligned rings, and the time with its colon centred. Stream Deck: smoother animations, with low CPU.
 - Faster installer and update: the program is built in parallel with everything else (closing NEXUS, copying, downloads, Stream Deck) and shortcuts are made in one go.
-- Aesthetic widgets (experimental, their own category): day of the week, time, date and how much of the year has passed, each in its own widget, in a geometric font drawn by NEXUS, with no box and an option to stretch the letters edge to edge.
 - New widgets: shortcuts (free memory, game mode, switch power plan and toggle the overlay with one click) and a month calendar with Portuguese holidays and the next holiday.
 - New widgets: temperatures, what is using the PC and sound (switch output, microphone and mute with one click). Each widget comes in small, medium or large (right-click it), System shows processor and graphics card power, Network shows every drive and the music cover appears.
 - Widgets: sized in desktop icons and snapped to their grid (they never overlap), an iPhone-like font (Inter) and their own customisation: numbers, text colour, accent, more or less opaque glass, corners and a clock with seconds or 12 hours.

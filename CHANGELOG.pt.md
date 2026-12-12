@@ -2,6 +2,50 @@
 
 Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na janela NOVIDADES.
 
+## v2.8.4
+[⬇ zip completo](versoes/v2.8.4/NEXUS-Monitor-v2.8.4.zip?raw=1) · [atualização](versoes/v2.8.4/NEXUS-Monitor-v2.8.4-update.zip?raw=1)
+
+- Widgets: retirei os widgets de estética (experimentais) da 2.8.3: dia da semana, horas, data e ano; o aspeto «Estética» das letras mantém-se.
+- Widgets: vidro estilo iOS (opção nova em Opções, nos widgets): luz suave a descer do topo, brilho fino nas margens e um aro de luz muito fino; o vidro escuro não clareia. Desligado, fica o vidro de antes.
+- Equalizador: por trás da curva aparece o som que está a passar pelo dispositivo (analisador de espetro, só no PC), a curva é suave e há um controlo de proteção contra a distorção; o aviso de que o dispositivo não está preparado ficou bem visível.
+- Auscultadores: ao ligares o cabo para carregar, já não aparecem duas vezes na lista de baterias.
+- Widgets: o arco do sol liga-se à bola, a Lua é mais nítida e realista (o lado escuro ainda se vê) e o mapa-mundo é maior e mais limpo.
+- Widgets: letra clara ou escura automática pelo papel de parede (também com o Wallpaper Engine); pilhas de widgets (botão direito, «Juntar numa pilha com…», e a roda do rato troca); modo de editar como no iPhone (botão direito, «Editar widgets»: abanam e ganham botão de tirar e de mudar o tamanho); clicar num widget abre a página certa do NEXUS.
+- Sistema: os números dentro dos anéis (CPU, GPU, RAM) passam de um valor para o outro a deslizar, em vez de saltarem.
+- Baterias: ícones novos nos anéis dos dispositivos (rato, teclado, auscultadores, auriculares, comando e outro), mais detalhados e ao estilo dos widgets da Apple.
+- Widgets: novo widget «Aplicações»: atalhos dos programas que escolheres, em mosaicos de vidro com o ícone de cada um. Carrega para abrir; com o botão direito adicionas ou tiras programas e atalhos. Fica tudo guardado no PC.
+- Widgets: novo widget «Tempo»: cidade, temperatura, estado e as próximas 6 horas; de noite mostra a fase da Lua desenhada. Precisa da internet, por isso vem desligado: liga «Procurar o tempo na internet» (só envia as coordenadas da cidade a open-meteo.com).
+- Widgets: novo widget «Sol e Lua»: o próximo nascer ou pôr do sol com o arco do dia e a Lua grande com a fase de agora. Calculado no PC, sem internet.
+- Widgets: novo widget «Mapa-mundo»: mapa de pontos com a linha do dia e da noite, as cidades do relógio de ponteiros em destaque e a hora da primeira em grande. Calculado no PC, sem internet.
+- Widgets: as cidades do tempo e do sol passam a ser as principais de cada país das línguas do NEXUS (Lisboa, São Paulo, Madrid, Cidade do México, Paris, Berlim, Londres e Nova Iorque); os widgets novos ficaram com as mesmas larguras e alturas dos outros; o relógio de ponteiros tem um desenho novo.
+- Baterias: o «cheio em …» já não é cortado: a letra do tempo tem mais espaço.
+- Baterias: o tempo até aos 100 % fica guardado nas definições do NEXUS: reiniciar ou atualizar o NEXUS a meio de uma carga já não o perde.
+- Baterias: o tempo até aos 100 % já calculado nunca volta a «a calcular»: se não houver ritmo novo, fica o anterior a descer, e o ritmo fica guardado logo para as cargas seguintes.
+- Widgets: um texto que não cabe na largura encolhe um pouco antes de ser cortado (por exemplo «cheia em 3h24» nas baterias).
+- Widgets: quando estão tapados por outra janela ou há um programa em ecrã inteiro, não desenham, não leem dados e quase não acordam (menos consumo).
+- Baterias: os dispositivos ficam juntos por tipo (ratos, teclados, fones, comandos…) e, dentro de cada tipo, por ordem alfabética.
+- Baterias: o tempo que falta até descarregar também fica guardado (recalcula de 10 em 10 minutos, desce sozinho entre cálculos) e aprende ao longo dos ciclos, gastando menos recursos.
+- Baterias: o tempo de carga aprende ao longo das recargas: o ritmo de cada carga entra na média das anteriores, por isso fica cada vez mais certo.
+- Baterias: o tempo até aos 100 % fica guardado e só é recalculado de 5 em 5 minutos (entre cálculos vai descendo sozinho e as mudanças são suavizadas).
+- Baterias: o tempo até aos 100 % aparece mais cedo (mede-se a partir do primeiro degrau da carga) e uma leitura falhada já não o apaga.
+- Baterias: o aviso «a carregar» já não desaparece por uns segundos quando uma leitura do rato falha.
+- Widgets: os anéis deslizam até ao valor novo com um movimento mais suave e ao ritmo do tempo real (mantém as 25 imagens por segundo, sem gastar mais).
+- Baterias: enquanto o tempo até aos 100 % ainda não se sabe (os primeiros minutos da carga), aparece «a calcular».
+- Letras: a passagem de uma linha para a seguinte é mais lenta e suave, com as linhas a arrancar em cascata.
+- Letras: uma frase maior do que a janela mantém o tamanho e desce aos poucos, ao ritmo da música, para mostrar o que falta.
+- Letras: a posição da música é lida com a hora exacta e sem arredondar, para a letra ficar sincronizada com o que se ouve.
+- Baterias: com mais de 4 dispositivos, as linhas ficam equilibradas (5 = 3+2) em vez de um anel sozinho.
+- Baterias: um dispositivo a carregar mostra quanto falta até aos 100 % («cheia em 1h20»), pelo ritmo da carga.
+- Música: clicar na barra do tempo (no widget normal e no de letras) salta para esse ponto da música ou do vídeo; o de letras mostra também o programa que está a tocar.
+- Widgets mais fluidos: aparecem a crescer um pouco e a ganhar opacidade, e os anéis deslizam até ao valor novo em vez de saltarem.
+- Widget «Música com letras»: a capa desfocada como fundo, a capa pequena, os botões e a barra do tempo; mostra as letras em tempo com a música (opcional, desligado por defeito: procura-as em lrclib.net ou lê ficheiros .lrc do PC).
+- Widgets: o desfoque do que está por trás já segue os cantos redondos (antes via-se um retângulo escuro por trás de cada widget).
+- Relógio de ponteiros: pequeno com um relógio, médio com quatro cidades (hora, «Hoje/Amanhã» e a diferença de horas); a face é clara de dia e escura de noite.
+- Som: quando o Windows falha uma leitura da lista de dispositivos, o NEXUS tenta outra vez e mantém a última lista boa.
+- Stream Deck: se o dispositivo de som estiver desligado, a tecla mostra o nome dele e «desligado» em vez de «não encontrado».
+- Stream Deck: as teclas de saída de som encontram o dispositivo mais depressa e seguem-no se o Windows lhe mudar o id.
+- Baterias: bateria fraca (20 % ou menos) a vermelho de alerta, também nos dispositivos desligados; a carregar, o anel fica verde com um raio.
+
 ## v2.8.3
 [⬇ zip completo](versoes/v2.8.3/NEXUS-Monitor-v2.8.3.zip?raw=1) · [atualização](versoes/v2.8.3/NEXUS-Monitor-v2.8.3-update.zip?raw=1)
 
@@ -18,7 +62,6 @@ Todas as versões estão em [`versoes/`](versoes). O NEXUS mostra estas notas na
 - Widgets: ao usar «Mostrar o ambiente de trabalho» os widgets continuam à vista.
 - Calendário: linhas mais juntas, número e círculo de hoje alinhados; o Sistema com anéis contínuos e alinhados, e a hora com os dois pontos centrados. Stream Deck: animações mais fluidas, com pouco CPU.
 - Instalador e update mais rápidos: o programa é criado em paralelo com o resto (fechar o NEXUS, copiar, downloads, Stream Deck) e os atalhos fazem-se de uma vez.
-- Widgets de estética (experimental, categoria à parte): dia da semana, horas, data e o ano que já passou, cada um no seu widget, numa letra geométrica desenhada pelo NEXUS, sem caixa, com a opção de esticar as letras de ponta a ponta.
 - Widgets novos: atalhos (limpar memória, modo jogo, mudar o plano de energia e ligar o overlay com um clique) e calendário do mês com os feriados de Portugal e o próximo feriado.
 - Widgets novos: temperaturas, o que está a gastar e som (mudar a saída, microfone e som mudo com um clique). Cada widget tem tamanho pequeno, médio ou grande (botão direito em cima dele), o Sistema mostra o consumo do processador e da placa, a Rede mostra todos os discos e a capa da música aparece.
 - Widgets: medem-se em ícones do ambiente de trabalho e encaixam na grelha deles (nunca ficam uns em cima dos outros), letra parecida com a do iPhone (Inter) e personalização só para eles: números, cor da letra, destaque, vidro mais ou menos tapado, cantos e relógio com segundos ou de 12 horas.
